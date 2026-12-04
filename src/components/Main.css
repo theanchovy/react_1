@@ -1,5 +1,10 @@
 ﻿main
 {
-    min-height:10vh;
+    min-height:70vh;
+/*    min-height:10vh;*/
+
 /*    min-height:calc(100vh-50vh-10vh);*/
+    display:flex;
+    justify-content:space-around;
+    flex-wrap:wrap;
 }
