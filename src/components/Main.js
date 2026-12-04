@@ -1,5 +1,6 @@
 ﻿import './Main.css'
 import Card from './Card';
+
 function Main(props) {
     return (
         <main>
